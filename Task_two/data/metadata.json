@@ -1,0 +1,464 @@
+[
+ {
+  "file": "builtin__IDV1.csv",
+  "controller": "builtin",
+  "scenario": "IDV1",
+  "events": [
+   [
+    2.0,
+    "idv",
+    1,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 505
+ },
+ {
+  "file": "builtin__IDV11.csv",
+  "controller": "builtin",
+  "scenario": "IDV11",
+  "events": [
+   [
+    2.0,
+    "idv",
+    11,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 488
+ },
+ {
+  "file": "builtin__IDV12+15.csv",
+  "controller": "builtin",
+  "scenario": "IDV12+15",
+  "events": [
+   [
+    2.0,
+    "idv",
+    12,
+    1
+   ],
+   [
+    2.0,
+    "idv",
+    15,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 487
+ },
+ {
+  "file": "builtin__IDV13.csv",
+  "controller": "builtin",
+  "scenario": "IDV13",
+  "events": [
+   [
+    2.0,
+    "idv",
+    13,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 490
+ },
+ {
+  "file": "builtin__IDV14.csv",
+  "controller": "builtin",
+  "scenario": "IDV14",
+  "events": [
+   [
+    2.0,
+    "idv",
+    14,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 488
+ },
+ {
+  "file": "builtin__IDV2.csv",
+  "controller": "builtin",
+  "scenario": "IDV2",
+  "events": [
+   [
+    2.0,
+    "idv",
+    2,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 508
+ },
+ {
+  "file": "builtin__IDV4.csv",
+  "controller": "builtin",
+  "scenario": "IDV4",
+  "events": [
+   [
+    2.0,
+    "idv",
+    4,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 509
+ },
+ {
+  "file": "builtin__IDV5.csv",
+  "controller": "builtin",
+  "scenario": "IDV5",
+  "events": [
+   [
+    2.0,
+    "idv",
+    5,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 502
+ },
+ {
+  "file": "builtin__IDV6.csv",
+  "controller": "builtin",
+  "scenario": "IDV6",
+  "events": [
+   [
+    2.0,
+    "idv",
+    6,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": 7.791666666666667,
+  "wall_s": 92
+ },
+ {
+  "file": "builtin__IDV7.csv",
+  "controller": "builtin",
+  "scenario": "IDV7",
+  "events": [
+   [
+    2.0,
+    "idv",
+    7,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 502
+ },
+ {
+  "file": "builtin__IDV8.csv",
+  "controller": "builtin",
+  "scenario": "IDV8",
+  "events": [
+   [
+    2.0,
+    "idv",
+    8,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 489
+ },
+ {
+  "file": "builtin__normal.csv",
+  "controller": "builtin",
+  "scenario": "normal",
+  "events": [],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 487
+ },
+ {
+  "file": "ricker__G_-10mol.csv",
+  "controller": "ricker",
+  "scenario": "G_-10mol",
+  "events": [
+   [
+    2.0,
+    "sp",
+    "G",
+    43.724
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 519
+ },
+ {
+  "file": "ricker__IDV1.csv",
+  "controller": "ricker",
+  "scenario": "IDV1",
+  "events": [
+   [
+    2.0,
+    "idv",
+    1,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 519
+ },
+ {
+  "file": "ricker__IDV11.csv",
+  "controller": "ricker",
+  "scenario": "IDV11",
+  "events": [
+   [
+    2.0,
+    "idv",
+    11,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 544
+ },
+ {
+  "file": "ricker__IDV12+15.csv",
+  "controller": "ricker",
+  "scenario": "IDV12+15",
+  "events": [
+   [
+    2.0,
+    "idv",
+    12,
+    1
+   ],
+   [
+    2.0,
+    "idv",
+    15,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 546
+ },
+ {
+  "file": "ricker__IDV13.csv",
+  "controller": "ricker",
+  "scenario": "IDV13",
+  "events": [
+   [
+    2.0,
+    "idv",
+    13,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 546
+ },
+ {
+  "file": "ricker__IDV14.csv",
+  "controller": "ricker",
+  "scenario": "IDV14",
+  "events": [
+   [
+    2.0,
+    "idv",
+    14,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 547
+ },
+ {
+  "file": "ricker__IDV2.csv",
+  "controller": "ricker",
+  "scenario": "IDV2",
+  "events": [
+   [
+    2.0,
+    "idv",
+    2,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 523
+ },
+ {
+  "file": "ricker__IDV4.csv",
+  "controller": "ricker",
+  "scenario": "IDV4",
+  "events": [
+   [
+    2.0,
+    "idv",
+    4,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 522
+ },
+ {
+  "file": "ricker__IDV5.csv",
+  "controller": "ricker",
+  "scenario": "IDV5",
+  "events": [
+   [
+    2.0,
+    "idv",
+    5,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 521
+ },
+ {
+  "file": "ricker__IDV6.csv",
+  "controller": "ricker",
+  "scenario": "IDV6",
+  "events": [
+   [
+    2.0,
+    "idv",
+    6,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 543
+ },
+ {
+  "file": "ricker__IDV7.csv",
+  "controller": "ricker",
+  "scenario": "IDV7",
+  "events": [
+   [
+    2.0,
+    "idv",
+    7,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 543
+ },
+ {
+  "file": "ricker__IDV8.csv",
+  "controller": "ricker",
+  "scenario": "IDV8",
+  "events": [
+   [
+    2.0,
+    "idv",
+    8,
+    1
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 544
+ },
+ {
+  "file": "ricker__P_-60kPa.csv",
+  "controller": "ricker",
+  "scenario": "P_-60kPa",
+  "events": [
+   [
+    2.0,
+    "sp",
+    "P",
+    2645.0
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 518
+ },
+ {
+  "file": "ricker__normal.csv",
+  "controller": "ricker",
+  "scenario": "normal",
+  "events": [],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 518
+ },
+ {
+  "file": "ricker__prod_+15pct.csv",
+  "controller": "ricker",
+  "scenario": "prod_+15pct",
+  "events": [
+   [
+    2.0,
+    "sp",
+    "prod",
+    26.39135
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 521
+ },
+ {
+  "file": "ricker__prod_-15pct.csv",
+  "controller": "ricker",
+  "scenario": "prod_-15pct",
+  "events": [
+   [
+    2.0,
+    "sp",
+    "prod",
+    19.50665
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 517
+ },
+ {
+  "file": "ricker__prod_max.csv",
+  "controller": "ricker",
+  "scenario": "prod_max",
+  "events": [
+   [
+    2.0,
+    "sp",
+    "prod",
+    32.1286
+   ]
+  ],
+  "hours": 48.0,
+  "shutdown_h": null,
+  "wall_s": 521
+ }
+]
