@@ -1,0 +1,5 @@
+numpy>=1.22
+scipy>=1.7
+pandas>=1.5
+matplotlib>=3.5
+# TEP simulator (course version, pure-Python backend). See README for install.

@@ -1,0 +1,90 @@
+{
+  "train_samples": 2880,
+  "variables": 53,
+  "constant_variables_dropped": [
+    "XMV12"
+  ],
+  "shutdown_runs": [
+    [
+      "fault06_test_r1.csv",
+      13.842499999983389
+    ],
+    [
+      "fault06_test_r2.csv",
+      13.929722222205346
+    ],
+    [
+      "fault06_test_r3.csv",
+      13.894722222205452
+    ],
+    [
+      "fault12_test_r1.csv",
+      24.364444444449322
+    ],
+    [
+      "fault18_test_r1.csv",
+      22.723333333332707
+    ],
+    [
+      "fault18_test_r2.csv",
+      27.689444444460474
+    ],
+    [
+      "fault18_test_r3.csv",
+      22.089166666663914
+    ]
+  ],
+  "PCA": {
+    "lags": 0,
+    "window": 1,
+    "n_pc": 11,
+    "n_inputs": 52,
+    "limits": {
+      "T2": 38.808948960143375,
+      "Q": 45.15749470649358
+    },
+    "theoretical_99_limits": {
+      "T2": 24.88785905559057,
+      "Q": 40.074776679863156
+    }
+  },
+  "DPCA": {
+    "lags": 2,
+    "window": 1,
+    "n_pc": 30,
+    "n_inputs": 156,
+    "limits": {
+      "T2": 61.51803336687703,
+      "Q": 94.3074299570673
+    },
+    "theoretical_99_limits": {
+      "T2": 51.63607251935494,
+      "Q": 75.11658513477757
+    }
+  },
+  "MW-DPCA": {
+    "lags": 2,
+    "window": 10,
+    "n_pc": 30,
+    "n_inputs": 156,
+    "limits": {
+      "T2": 56.89672173457643,
+      "Q": 70.99373766924623
+    },
+    "theoretical_99_limits": {
+      "T2": 51.63607251935494,
+      "Q": 75.11658513477757
+    }
+  },
+  "Baseline": {
+    "lags": 0,
+    "window": 1,
+    "n_pc": 0,
+    "n_inputs": 1,
+    "limits": {
+      "z": 3.0
+    },
+    "theoretical_99_limits": {}
+  },
+  "benchmark": "results/benchmark_braatz_dpca.csv"
+}
